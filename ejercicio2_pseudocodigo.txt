@@ -1,0 +1,37 @@
+PRACTICA 3 - EJERCICIO 2
+Pseudocodigo: Conteo de secuencias FASTA
+
+# INICIO DEL ALGORITMO
+INICIO
+
+   # 1. Identificar todos los archivos FASTA del directorio
+   archivos_fasta <- BUSCAR todos los archivos con extension ".fasta" en el directorio actual
+   
+   # 2. Crear o vaciar al archivo de resumen
+   CREAR "resumen_secuencias.txt"
+
+   # 3. Recorrer todos los archivos FASTA encontrados
+   PARA CADA archivo EN archivos_fasta HACER
+ 
+      #Inicializar el contrador de secuencias
+      numero_secuencias <- 0
+
+   # 4. Leer el archivo y contar las secuencias de ADN
+   PARA CADA linia EN archivo HACER
+
+      SI linea comienza con ">" ENTONCES
+          numero_secuencias <- numero_secuencias + 1
+      FIN SI
+
+  FIN PARA 
+   
+   # 5.Guardar el nombre del archivo y su numero de secuencias 
+   ESCRIBIR en "resumen_secuencias.txt":
+       "Nombre del archivo: " + archivo + " " + numero_secuencias
+
+  FIN PARA
+
+  # 6. Mostrar mensaje de finalizacion
+  MOSTRAR "Analisis finalizado"
+
+FIN

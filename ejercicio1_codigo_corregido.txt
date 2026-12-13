@@ -1,0 +1,33 @@
+#!/bin/bash
+
+# Comprobar que se han proporcianado dos argumentos
+if [ "$#" -ne 2 ]; then
+    echo "Uso: $O GEN ARCHIVO"
+    exit 1
+fi 
+
+
+# Guardar los argumentos en variables descriptivas
+gen="$1"
+
+archivo="$2"
+
+# Comprobar que el archivo existe
+if [ ! -f "$archivo" ]; then
+    echo "Error: el archivo no existe"
+    exit 1
+fi
+
+# Buscar el gen y guardar las coincidencias
+grep "$gen" "$archivo" > resultados.txt
+
+# Contar el numero de coincidencias
+coincidencias=$(wc -l < resultados.txt)
+
+# Mostrar los resultados por pantalla
+echo "Gen analizado: $gen"
+echo "Coincidencias encontradas: $coincidencias"
+
+# Crear el informe final
+echo "Analisis finalizado para el gen $gen. Coincidencias: $coincidencias"  > informe_analisis.txt
+

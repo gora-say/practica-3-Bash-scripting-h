@@ -1,0 +1,5 @@
+Nombre del archivo: muestra_01.fasta - Numero de secuencias: 45000
+Nombre del archivo: muestra_02.fasta - Numero de secuencias: 34000
+Nombre del archivo: muestra_03.fasta - Numero de secuencias: 33500
+Nombre del archivo: muestra_04.fasta - Numero de secuencias: 35000
+Nombre del archivo: muestra_05.fasta - Numero de secuencias: 11000
